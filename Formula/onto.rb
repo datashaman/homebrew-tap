@@ -4,15 +4,15 @@ class Onto < Formula
   license "MIT"
 
   on_macos do
-    url "https://github.com/datashaman/onto/releases/download/v0.18.0/onto-macos-arm64.tar.gz"
-    sha256 "66944cf67e2ab399cc5249c0a1cc7f0d2d7a0351e4496d91086bcc29271f623d"
+    url "https://github.com/datashaman/onto/releases/download/v0.19.0/onto-macos-arm64.tar.gz"
+    sha256 "31cabf644b2dfd00eda93beb28ffaabdc8f9aa082d1a355545c66b09b6026f50"
 
     depends_on arch: :arm64
   end
 
   on_linux do
-    url "https://github.com/datashaman/onto/releases/download/v0.18.0/onto-linux-x86_64.tar.gz"
-    sha256 "ee2e67823b97b6c411c990dc921fa0d77eb3a846ee87c48734eb8def9f21b74d"
+    url "https://github.com/datashaman/onto/releases/download/v0.19.0/onto-linux-x86_64.tar.gz"
+    sha256 "7ff3aafaf1e0c63bc91849a5cc2167800ce0bec3cc47255404da1452a10369e9"
 
     depends_on arch: :x86_64
   end
